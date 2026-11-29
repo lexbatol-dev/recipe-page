@@ -57,6 +57,19 @@ table {
 
 body {
     font-family: var(--font-family-base);
+    line-height: 1.5;
+    background-color: var(--color-white);
+    color: var(--color-stone-600);
+}
+
+.recipe-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.recipe-content {
+    padding: 2rem;
 }
 
 h1,
