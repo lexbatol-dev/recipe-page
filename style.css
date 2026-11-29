@@ -175,6 +175,22 @@ section li::marker {
   margin-block-end: 1rem;
 }
 
+.attribution {
+  padding-block: 1.5rem;
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--color-rose-800);
+}
+
+.attribution a {
+  color: var(--color-link);
+}
+
+.attribution a:focus-visible {
+  outline: 2px solid var(--color-rose-800);
+  outline-offset: 2px;
+}
+
 @media (min-width: 40rem) {
   body {
     background-color: var(--color-stone-100);
