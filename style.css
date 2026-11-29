@@ -28,6 +28,8 @@
 
   --color-white: hsl(0, 0%, 100%);
 
+  --color-link: hsl(228, 45%, 44%);
+
   --font-family-base: "Outfit", sans-serif;
   --font-family-heading: "Young Serif", serif;
 
@@ -173,11 +175,31 @@ section li::marker {
   margin-block-end: 1rem;
 }
 
-.attribution {
-  font-size: 0.6875rem;
-  text-align: center;
-}
+@media (min-width: 40rem) {
+  body {
+    background-color: var(--color-stone-100);
+    padding: 2.5rem;
+  }
 
-.attribution a {
-  color: hsl(228, 45%, 44%);
+  main {
+    padding-block: 5rem;
+  }
+
+  .recipe {
+    background-color: var(--color-white);
+    width: 100%;
+    max-inline-size: 46rem;
+    margin-inline: auto;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .recipe-image {
+    border-radius: 0.75rem;
+  }
+
+  .recipe-content {
+    padding-inline: 0;
+    padding-block-end: 0;
+  }
 }
