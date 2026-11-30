@@ -1,4 +1,4 @@
-/*.....*/
+/* Font setting */
 
 @font-face {
   font-family: "Outfit";
@@ -15,6 +15,8 @@
   font-weight: 400;
   font-display: swap;
 }
+
+/* Variables */
 
 :root {
   --color-brown-800: hsl(14, 45%, 36%);
@@ -38,13 +40,19 @@
   --font-weight-bold: 700;
 }
 
+/* Reset and base styles */
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
-  /* outline: 2px dashed var(--color-brown-800);
-  background-color: black;
-  color: white; */
+}
+
+body {
+  font-family: var(--font-family-base);
+  line-height: 1.5;
+  background-color: var(--color-white);
+  color: var(--color-stone-600);
 }
 
 h1,
@@ -55,67 +63,15 @@ ul {
   margin: 0;
 }
 
-table {
-  border-spacing: 0;
-}
-
-body {
-  font-family: var(--font-family-base);
-  line-height: 1.5;
-  background-color: var(--color-white);
-  color: var(--color-stone-600);
-}
-
-.recipe-image {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.recipe-content {
-  padding: 2rem;
-}
-
 h1,
 h2 {
   font-family: var(--font-family-heading);
   font-weight: var(--font-weight-regular);
 }
 
-header h1 {
-  font-size: 2.25rem;
-  line-height: 1;
-  color: var(--color-stone-900);
-  margin-block-end: 1.5rem;
-}
-
-.recipe-content h2 {
-  font-size: 1.75rem;
-  color: var(--color-brown-800);
-}
-
-.recipe-preparation h2 {
-  font-family: var(--font-family-base);
-  font-size: 1.25rem;
-  font-weight: var(--font-weight-semi-bold);
-  color: var(--color-rose-800);
-}
-
-.recipe-preparation {
-  padding: 1.5rem;
-  background-color: var(--color-rose-50);
-  border-radius: 0.625rem;
-  margin-block-start: 1.5rem;
-}
-
 section {
   padding-block-end: 2rem;
   margin-block-end: 2rem;
-}
-
-.recipe-ingredients,
-.recipe-instructions {
-  border-block-end: 1px solid var(--color-stone-150);
 }
 
 ul,
@@ -128,15 +84,64 @@ li {
   margin-block-end: 0.25rem;
 }
 
+section li::marker {
+  color: var(--color-brown-800);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Image and content */
+
+.recipe-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.recipe-content {
+  padding: 2rem;
+}
+
+.recipe-content h2 {
+  font-size: 1.75rem;
+  color: var(--color-brown-800);
+}
+
+header h1 {
+  font-size: 2.25rem;
+  line-height: 1;
+  color: var(--color-stone-900);
+  margin-block-end: 1.5rem;
+}
+
+/* Preparation time */
+
+.recipe-preparation {
+  padding: 1.5rem;
+  background-color: var(--color-rose-50);
+  border-radius: 0.625rem;
+  margin-block-start: 1.5rem;
+}
+
+.recipe-preparation h2 {
+  font-family: var(--font-family-base);
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-semi-bold);
+  color: var(--color-rose-800);
+}
+
 .recipe-preparation li::marker {
   color: var(--color-rose-800);
   font-weight: var(--font-weight-bold);
 }
 
-section li::marker {
-  color: var(--color-brown-800);
-  font-weight: var(--font-weight-bold);
+/* Section dividers */
+
+.recipe-ingredients,
+.recipe-instructions {
+  border-block-end: 1px solid var(--color-stone-150);
 }
+
+/* Nutrition table */
 
 .recipe-nutrition {
   margin-block-end: 0;
@@ -175,6 +180,8 @@ section li::marker {
   margin-block-end: 1rem;
 }
 
+/* Footer */
+
 .attribution {
   padding-block: 1.5rem;
   font-size: 0.75rem;
@@ -190,6 +197,8 @@ section li::marker {
   outline: 2px solid var(--color-rose-800);
   outline-offset: 2px;
 }
+
+/* Desktop layout */
 
 @media (min-width: 40rem) {
   body {
